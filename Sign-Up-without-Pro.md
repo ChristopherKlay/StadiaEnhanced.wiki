@@ -9,6 +9,7 @@ You **can** however skip the trial by simply starting a game that is entirely fr
 [![Crayta](https://i.imgur.com/kff4Cax.jpg)](https://stadia.google.com/games/crayta)
 [![Destiny](https://i.imgur.com/w76Ne0t.jpg)](https://stadia.google.com/games/destiny-2)
 [![Bomberman](https://i.imgur.com/txfeN4X.jpg)](https://stadia.google.com/games/super-bomberman-r-online)
+[![HITMAN](https://i.imgur.com/DKrwEyB.jpg)](https://stadia.google.com/games/hitman)
 
 Opening a free to play game will greet you with a page dedicated to said game and the option to play it on Stadia - clicking the "Play on Stadia" link will start a login process in which you login via the Google account of your choice.
 
