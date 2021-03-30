@@ -9,6 +9,7 @@
 * [Upcoming Releases](https://www.reddit.com/r/Stadia/wiki/upcominggames)
 * [Stadia Hunters - Stadia Achievement Tracking and Guides](https://stadiahunters.com)
 * [Stadia Source - News & Reviews](https://stadiasource.com)
+* [Pro Game Monitor](http://tabsoft.co/3sfCfWJ)
 * [Find-A-Buddy](https://www.reddit.com/r/Stadia/collection/59778b3b-3512-4f82-8234-13bcff3c3954)
 
 ## Social Media
