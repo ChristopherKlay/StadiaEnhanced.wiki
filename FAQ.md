@@ -8,6 +8,7 @@
 * [Is there a difference between using a Chromecast or my PC?](#is-there-a-difference-between-using-a-chromecast-or-my-pc)
 * [Can't i just play the games i already own?](#cant-i-just-play-the-games-i-already-own)
 * [Why is there no cross-play / cross-save in this game?](#why-is-there-no-cross-play--cross-save-in-this-game)
+* [How does State Share work?](#how-does-state-share-work)
 
 # Questions & Answers
 
@@ -60,3 +61,13 @@ A very basic example of this for the future would be multiplayer games and acces
 **The implementation of those features is up to the developers.**
 
 Stadia fully supports cross-play and cross-save and multiple titles already feature both of them, but at the same time it isn't a requirement for games. Just like on PC and consoles, not all games will have these features - the number of games allowing you to play independent of the platform you chose, however hopefully grows.
+
+***
+
+### How does State-Share work?
+
+**It's effectively a personal start-up command, including some of your data.**
+
+When you capture a screenshot including a state share, some information (like the world seed / ID, your inventory, ..) are saved together with the specific game you took the screenshot in. When someone opens said state share they are given the option to "Play" your state share, which effectively starts a new session of the linked game (the user still needs to own the given title) but at the same time also imports the data saved when creating the state share itself. This allows you for example to directly load into the same world (via the seed/ID) with specific items (in your inventory, or for example collectable on the ground where someone left them) compared to the person who saved the state share in the beginning.
+
+What exactly is saved in these state shares is up to the developers of the game and their implementation - Pixeljunk Raiders for example saves the world you play, used blueprints and even weapons you dropped before saving the state share. The maximum size of saved data per state share is limited however, so certain elements (for example a full map in Terraria) currently wouldn't be able to get shared this way.
