@@ -2,7 +2,7 @@ If you claimed a Stadia Pro game in the past, or are currently subscribed to a s
 
 ![GRID Claimed](https://i.imgur.com/rTaQOjP.png)
 
-This usually isn't a issue, since you already "own" the game and you are free to play it. The issue comes up when a game is currently for example on sale and you would like to drop your subscription, but can't do so before the sale is already over - which results in you having to pay full price, after the game lost it's claimed status.
+This usually isn't an issue, since you already "own" the game and you are free to play it. The issue comes up when a game is currently for example on sale and you would like to drop your subscription, but can't do so before the sale is already over - which results in you having to pay full price, after the game lost it's claimed status.
 
 A (hopefully temporarily) solution to this is effectively copying the buy option from a different account (any account that can still purchase the game), which allows you to trigger the normal purchase dialog for a game, despite it currently being claimed - this includes sales and other aspects.
 
