@@ -14,7 +14,7 @@ console.log("document.querySelector('.Dim3Z').outerHTML = '" + document.querySel
 ```
 This will generate a bigger block of text - copy it entirely.
 
-On the account you want to buy the game on, open the exact same store page, refresh the page(F5) and paste the text you just copied into the console. The same purchase options you had available on the account that used the code above, are now available on the account you already claimed the game with.
+On the account you want to buy the game on, open the exact same store page, refresh the page (F5) and paste the text you just copied into the console. The same purchase options you had available on the account that used the code above, are now available on the account you already claimed the game with.
 
 ![enter image description here](https://i.imgur.com/pQB9Ms1.png)
 
