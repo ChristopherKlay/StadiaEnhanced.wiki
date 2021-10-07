@@ -10,11 +10,15 @@ A (hopefully temporarily) solution to this is effectively copying the buy option
 
 On the account that can still buy the game, view the store page of the specific game you want to purchase and open up the console (F12). The following code will automatically copy the needed element and prepare it:
 ```
-console.log("document.querySelector('.Dim3Z').outerHTML = '" + document.querySelector('.Dim3Z').outerHTML + "'")
+"document.querySelector('.Dim3Z').outerHTML = '" + document.querySelector('.Dim3Z').outerHTML + "'"
 ```
-This will generate a bigger block of text - copy it entirely.
+This will generate a bigger block of text - copy it entirely, except the ``` encasing it.
 
 On the account you want to buy the game on, open the exact same store page, refresh the page (F5) and paste the text you just copied into the console. The same purchase options you had available on the account that used the code above, are now available on the account you already claimed the game with.
+
+**Update:**
+
+Due to changes to Chrome and TrustedHTML, this no longer works in Google Chrome - Edge still works.
 
 ![enter image description here](https://i.imgur.com/pQB9Ms1.png)
 
