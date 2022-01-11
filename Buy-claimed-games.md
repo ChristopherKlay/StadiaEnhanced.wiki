@@ -11,7 +11,7 @@ A (hopefully temporarily) solution to this is effectively copying the buy option
 ### Copying the purchase option
 On the account that can still buy the game, view the store page of the specific game you want to purchase and open up the console (Rightclick -> Inspect -> Console tab). The following code will automatically copy the needed element and prepare it:
 ```
-"document.querySelector('.Dim3Z').outerHTML = '" + document.querySelector('.Dim3Z').outerHTML
+document.querySelector('.Dim3Z').outerHTML
 ```
 This will generate a bigger block of text - copy it entirely, except the ``` encasing it. This is the code for the purchase option you need later on - you can store it in a text file, send it to a friend (if you generate this option for him) and more.
 
