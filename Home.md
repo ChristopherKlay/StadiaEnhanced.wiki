@@ -3,7 +3,7 @@
 * [Stadia Enhanced Explained](https://github.com/ChristopherKlay/StadiaEnhanced/wiki/Stadia-Enhanced-Explained)
 * [FAQ](https://github.com/ChristopherKlay/StadiaEnhanced/wiki/FAQ)
 * [Guide: Sign-Up without Pro](https://github.com/ChristopherKlay/StadiaEnhanced/wiki/Sign-Up-without-Pro)
-* [Guide: Buy claimed games](https://github.com/ChristopherKlay/StadiaEnhanced/wiki/Buy-claimed-games)
+* [Guide: Purchase & Claim Workarounds](https://github.com/ChristopherKlay/StadiaEnhanced/wiki/Guide:-Purchase-&-Claim-Workarounds)
 
 ## Useful Links
 
