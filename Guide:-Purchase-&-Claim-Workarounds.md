@@ -2,7 +2,7 @@ If you claimed a Stadia Pro game in the past, or are currently subscribed to a s
 
 ![Before](https://i.imgur.com/fYIvh0v.jpg)
 
-This usually isn't an issue, since you already "own" the game and you are free to play it. The issue comes up when a game is currently for example on sale and you would like to drop your subscription, but can't do so before the sale is already over - which results in you having to pay full price, after the game lost it's claimed status. The same goes for games you previously purchased, where you can't claim a second copy (you effectively paid for), because you already "own" the game.
+This usually isn't an issue, since you already "own" the game and you are free to play it. The issue comes up when a game is currently for example on sale and you would like to drop your subscription, but can't do so before the sale is already over — which results in you having to pay full price, after the game lost it's claimed status. The same goes for games you previously purchased, where you can't claim a second copy (you effectively paid for), because you already "own" the game.
 
 A (hopefully temporarily) solution to this is effectively copying the buy/claim option from a different account (any account that still has the needed buy/claim option available), which allows you to i.e. trigger the normal purchase dialog for a game, despite it currently being claimed - this includes sales and other aspects.
 
@@ -31,6 +31,7 @@ The only limitations to this are;
 
 1. You need a second account, that can purchase/claim the game.
 2. Pro deals are only available, if the secondary account currently has Stadia Pro (including a trial) active.
+3. The offer has to be theoretically available for your account — you can't i.e. purchase a game with a Pro deal, that isn't available in your country.
 
 ## Issues
 
